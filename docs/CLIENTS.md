@@ -36,6 +36,7 @@ then `nomail@mail.com` when both are missing or blank.
 | Cursor | `.cursor/mcp.json` (this project) or `~/.cursor/mcp.json` (global) | same paths |
 | Codex CLI | `~/.codex/config.toml` (`[mcp_servers.*]`) | same |
 | Claude Code | `claude mcp add ...` (stored in `~/.claude.json`, or committable `.mcp.json` with `--scope project`) | same |
+| Rovo CLI | `~/.rovo/mcp.json` | `$HOME\.rovo\mcp.json` (PowerShell) |
 
 All JSON clients use the same shape: `{"mcpServers": {"paper-pilot": {"command": ..., "args": [...], "env": {...}}}}`.
 
@@ -105,6 +106,17 @@ args = ["--from", "git+https://github.com/aytzey/paper-pilot", "paper-pilot"]
 ```
 
 Or add it from the CLI: `codex mcp add paper_pilot -- uvx --from git+https://github.com/aytzey/paper-pilot paper-pilot`.
+
+## Rovo CLI
+
+Run `rovo mcp` to open the [Rovo CLI MCP configuration](https://community.atlassian.com/forums/discussion/3315222/introducing-rovo-cli-beta).
+Copy the `paper-pilot` entry from [`examples/rovo.mcp.json`](../examples/rovo.mcp.json) into
+`mcpServers`, keeping any other servers. The example sets `"transport": "stdio"` so Rovo
+launches Paper Pilot locally through `uvx`.
+
+Save the file and start a new `rovo` session. Use `/mcp` to check the server status and look for
+`search_literature` in the tool list. For [local Zotero](#optional-settings), add
+`"env": {"ZOTERO_LOCAL": "true"}` alongside `command` and `args`.
 
 ## Windows: "spawn uv ENOENT"
 
