@@ -35,6 +35,8 @@ No account, API key, email setup, or Zotero installation is required by Paper Pi
 
 **Claude Desktop or Cursor:** use the [copyable JSON configuration](#mcp-client-setup).
 
+**Rovo CLI** users can follow the [stdio setup guide](docs/CLIENTS.md#rovo-cli).
+
 **Try the tools without an AI client:**
 
 ```bash
@@ -128,7 +130,7 @@ For Claude Desktop or Cursor, add this server to your MCP configuration:
 }
 ```
 
-Ready-to-copy files: [Claude Desktop](examples/claude-desktop.mcp.json) · [Cursor](examples/cursor.mcp.json) · [Codex](examples/codex.config.toml).
+Ready-to-copy files: [Claude Desktop](examples/claude-desktop.mcp.json) · [Cursor](examples/cursor.mcp.json) · [Codex](examples/codex.config.toml) · [Rovo CLI](examples/rovo.mcp.json).
 
 On Windows, if the client cannot find `uvx`, use the executable's full path from `where.exe uvx`. Keep the arguments unchanged. [Client setup](docs/CLIENTS.md) covers configuration locations, local checkouts, updates, PDF capabilities, and optional Zotero setup.
 

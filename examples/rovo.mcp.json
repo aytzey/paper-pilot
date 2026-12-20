@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "paper-pilot": {
+      "transport": "stdio",
+      "command": "uvx",
+      "args": [
+        "--from",
+        "git+https://github.com/aytzey/paper-pilot",
+        "paper-pilot"
+      ]
+    }
+  }
+}
